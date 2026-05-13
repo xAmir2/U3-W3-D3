@@ -36,7 +36,7 @@ const MainSearch = () => {
         </Col>
         <Col xs={10} className="mx-auto">
           <Form onSubmit={handleSubmit}>
-            <Form.Control type="search" value={query} onChange={handleChange} placeholder="type and press Enter" />
+            <Form.Control type="search" value={query} onChange={handleChange} placeholder="Type and press Enter" />
           </Form>
         </Col>
         <Col xs={10} className="mx-auto mb-5">
